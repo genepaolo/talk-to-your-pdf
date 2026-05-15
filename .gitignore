@@ -1,0 +1,9 @@
+.rocketride/
+.claude/
+
+# Environment variables
+.env
+.env.local
+
+# Lock files
+package-lock.json
